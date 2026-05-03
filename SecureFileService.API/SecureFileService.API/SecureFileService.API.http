@@ -1,0 +1,6 @@
+@SecureFileService.API_HostAddress = http://localhost:5032
+
+GET {{SecureFileService.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
